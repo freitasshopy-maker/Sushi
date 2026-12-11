@@ -186,6 +186,20 @@ footer{padding-bottom:100px}
 .pontos{display:none;justify-content:center;gap:8px;margin-top:18px}
 .pontos button{width:8px;height:8px;border-radius:99px;border:0;padding:0;background:#ffffff40;transition:width .25s,background .25s}
 .pontos button.on{width:24px;background:var(--laranja)}
+
+@media(max-width:860px){
+ .hero{display:flex;align-items:center;padding:92px 0 40px;min-height:100svh}
+ .hero .wrap{grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:0;align-items:center}
+ .hero h1{font-size:clamp(1.65rem,8vw,2.4rem)}
+ .hero p.sub{font-size:.92rem;margin-top:14px}
+ .hero .olho{font-size:.65rem;letter-spacing:.12em}
+ #status{font-size:.72rem;padding:5px 10px}
+ .hero .acoes{flex-direction:column;align-items:flex-start;gap:14px}
+ .hero .btn{padding:13px 18px;font-size:.88rem}
+ .selos{display:none}
+ .hero .link{font-size:.8rem;white-space:nowrap}
+ .cena{order:0;height:min(68vh,520px);width:calc(100% + 30px);max-width:none;margin:0 -30px 0 0}
+}
 </style>
 </head>
 <body>
