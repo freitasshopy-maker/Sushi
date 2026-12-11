@@ -175,6 +175,17 @@ footer{padding-bottom:100px}
  .fab{left:auto;right:16px;bottom:16px}
 }
 @media(prefers-reduced-motion:reduce){.r,.rev.r,.revela .lista li,.revela .menus a,.revela .passos li,.revela .foto{opacity:1;transform:none}#poeira{display:none}}
+
+@media(max-width:860px){
+ .revs{display:grid;grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:86%;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none;margin-inline:-20px;padding:0 20px 8px;perspective:none}
+ .revs::-webkit-scrollbar{display:none}
+ .revs .rev{scroll-snap-align:center}
+ .rev.r,.rev.r.vista{opacity:1;transform:none}
+ .pontos{display:flex!important}
+}
+.pontos{display:none;justify-content:center;gap:8px;margin-top:18px}
+.pontos button{width:8px;height:8px;border-radius:99px;border:0;padding:0;background:#ffffff40;transition:width .25s,background .25s}
+.pontos button.on{width:24px;background:var(--laranja)}
 </style>
 </head>
 <body>
@@ -183,7 +194,7 @@ footer{padding-bottom:100px}
 <header>
  <div class="wrap">
   <a class="marca" href="#topo" aria-label="Kizui Sushi"><svg class="selo" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#b9460d"/><path d="M9 29 31 9M13 32 33 16" stroke="#fff" stroke-width="2.4" stroke-linecap="round" fill="none"/></svg><b>KIZUI<small>SUSHI</small></b><img class="logo-img" src="fotos/logo.png" alt=""></a>
-  <nav><a href="#ocasioes">Sua visita</a><a href="#rodizio">Rodízio</a><a href="#ambiente">Ambiente</a><a href="#avaliacoes">Avaliações</a><a href="#duvidas">Dúvidas</a><a href="#contato">Contato</a></nav>
+  <nav><a href="#ocasioes">Sua visita</a><a href="#rodizio">Rodízio</a><a href="#avaliacoes">Avaliações</a><a href="#duvidas">Dúvidas</a><a href="#contato">Contato</a></nav>
   <a class="btn btn-zap" data-zap="Olá! Vim pelo site e quero reservar uma mesa."><svg><use href="#z"/></svg>Reservar</a>
  </div>
 </header>
@@ -242,21 +253,6 @@ footer{padding-bottom:100px}
  </div>
 </section>
 
-<section id="ambiente" class="claro">
- <div class="wrap revela">
-  <p class="olho">Ambiente</p>
-  <h2>Conheça a casa antes de chegar</h2>
-  <p class="sub">Salão, balcão e os detalhes que fazem a visita valer a pena.</p>
-  <div class="galeria">
-   <div class="foto">Foto do salão<img src="fotos/salao.jpg" alt="Salão do Kizui Sushi"></div>
-   <div class="foto">Foto da fachada<img src="fotos/fachada.jpg" alt="Fachada do Kizui Sushi"></div>
-   <div class="foto">Foto do balcão ou bar<img src="fotos/bar.jpg" alt="Bar do Kizui Sushi"></div>
-   <div class="foto">Foto de uma mesa servida<img src="fotos/mesa.jpg" alt="Mesa servida no Kizui Sushi"></div>
-   <div class="foto">Foto de um prato da casa<img src="fotos/prato.jpg" alt="Prato do Kizui Sushi"></div>
-  </div>
- </div>
-</section>
-
 <section id="avaliacoes">
  <div class="wrap">
   <div class="placar r">
@@ -264,6 +260,7 @@ footer{padding-bottom:100px}
    <div class="nota"><strong data-conta="4.8" data-casas="1">4,8</strong><div><div class="estrelas"><i style="--s:0">★</i><i style="--s:1">★</i><i style="--s:2">★</i><i style="--s:3">★</i><i style="--s:4">★</i></div><span><em data-conta="2043">2.043</em> avaliações</span></div></div>
   </div>
   <div class="revs"><div class="rev r"><figure class="tilt"><div class="estrelas" aria-label="5 de 5 estrelas"><i style="--s:0">★</i><i style="--s:1">★</i><i style="--s:2">★</i><i style="--s:3">★</i><i style="--s:4">★</i></div><blockquote>Eu e minha família fomos muito bem atendidos pelo garçom Kaue, super simpático, atencioso, prestativo e carismático. O restaurante estava lotado e conseguimos uma mesa com cerca de 15 minutos de espera, sem reserva. A comida é maravilhosa, veio rápida, com variadas opções no rodízio. Destaco o salmão na pedra de sal - tem meu coração!<br>Vale ressaltar que o restaurante não cobra taxa de serviço!<br>Experiência maravilhosa. Recomendo.</blockquote><figcaption><span>T</span><div><b>thay</b><small>Avaliação no Google</small></div></figcaption></figure></div><div class="rev r"><figure class="tilt"><div class="estrelas" aria-label="5 de 5 estrelas"><i style="--s:0">★</i><i style="--s:1">★</i><i style="--s:2">★</i><i style="--s:3">★</i><i style="--s:4">★</i></div><blockquote>Ambiente muito bom, atendimento top, kaue é excelente, nos atendeu muito bem. Recomendo, comida estava boa também</blockquote><figcaption><span>T</span><div><b>Tamires Palhares Ferreira</b><small>Avaliação no Google</small></div></figcaption></figure></div><div class="rev r"><figure class="tilt"><div class="estrelas" aria-label="5 de 5 estrelas"><i style="--s:0">★</i><i style="--s:1">★</i><i style="--s:2">★</i><i style="--s:3">★</i><i style="--s:4">★</i></div><blockquote>Local excelente, atendimento dos funcionários impecável, sabor da comida perfeito. Com certeza voltarei mais vezes</blockquote><figcaption><span>C</span><div><b>Carolina bernardes</b><small>Avaliação no Google</small></div></figcaption></figure></div></div>
+  <div class="pontos" id="pontos"></div>
   <p class="mais"><a class="link" target="_blank" rel="noopener" href="https://maps.app.goo.gl/2fu9WFVaPKp4xFPS7">Ver todas no Google →</a></p>
  </div>
 </section>
@@ -405,6 +402,17 @@ if (!calmo) {
     for (const p of pts) { p.y -= p.v; if (p.y < 0) p.y = H2; cx.fillStyle = `rgba(240,150,60,${p.r/3})`; cx.beginPath(); cx.arc(p.x,p.y,p.r,0,7); cx.fill(); } }
     requestAnimationFrame(anima); })();
 }
+
+// carrossel de avaliacoes (celular)
+(() => {
+  const t = document.querySelector(".revs"), c = [...t.children], d = document.getElementById("pontos");
+  c.forEach((_, i) => { const b = document.createElement("button"); b.setAttribute("aria-label", "Avaliação " + (i+1));
+    b.onclick = () => t.scrollTo({left: c[i].offsetLeft - (t.clientWidth - c[i].offsetWidth)/2, behavior: "smooth"}); d.appendChild(b); });
+  const marcar = () => { const m = t.scrollLeft + t.clientWidth/2;
+    let k = 0; c.forEach((e,i) => { if (Math.abs(e.offsetLeft + e.offsetWidth/2 - m) < Math.abs(c[k].offsetLeft + c[k].offsetWidth/2 - m)) k = i; });
+    [...d.children].forEach((b,i) => b.classList.toggle("on", i === k)); };
+  t.addEventListener("scroll", marcar, {passive:true}); marcar();
+})();
 </script>
 </body>
 </html>
