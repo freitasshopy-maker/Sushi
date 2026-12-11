@@ -1,0 +1,8 @@
+KIZUI SUSHI - LANDING PAGE
+
+1) WhatsApp: no fim do index.html, confira a linha  const WHATSAPP = "551147474342";
+   Logotipo: salve a foto de perfil como fotos/logo.png
+2) Fotos do ambiente: salve na pasta fotos/ com estes nomes:
+   salao.jpg  fachada.jpg  bar.jpg  mesa.jpg  prato.jpg
+3) Publicar: envie a pasta para a Vercel (ou outra hospedagem de site estatico).
+4) Depois da aprovacao do restaurante, apague a linha "robots noindex" do index.html.
